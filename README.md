@@ -54,9 +54,9 @@ SQL (PostgreSQL), Google Sheets, Looker Studio
 ├── README.md
 ├── dashboard.png
 └── sql/
-    ├── 02_underperforming_stores.sql
-    ├── 03_daily_promo.sql
-    └── 04_promo2.sql
+    ├── underperforming_stores.sql
+    ├── daily_promo.sql
+    └── promo2.sql
 ```
 
 ## 👨‍💻 Author
